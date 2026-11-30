@@ -7,4 +7,4 @@ I’m a **Principal Technical Product Manager & AI Engineering Leader** with **9
 - 🌍 **Global Track Record:** Former Engineering Manager at **dijuno.ai** (London) and Lead/Technical PM at **Playstrange.com** (Berlin) and **Cheragh.com**, currently advising on decentralized **Web3 & AI** platforms.
 - 🛠️ **Core Stack:** Python, Java, C++, JavaScript/TypeScript, React, Spring Boot, AWS, PostgreSQL, CI/CD, and Shape Up / Agile.
 
-📫 **Let's connect:** [[Portfolio Website]](https://moiendev.github.io/portfolio/) • [Stackoverflow]([(https://stackoverflow.com/users/moiendev)) • [Email](mailto:moien.dev@gmail.com)
+📫 **Let's connect:** [[Portfolio Website]](https://moiendev.github.io/portfolio/) • [[Stackoverflow]](https://stackoverflow.com/users/moiendev) • [Email](mailto:moien.dev@gmail.com)
